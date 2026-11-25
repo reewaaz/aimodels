@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AI Stack Guide — November 2026</title>
+<meta name="description" content="Who makes every major AI model, how they rank, what each subscription actually costs, and whether it is worth it. Verified 25 November 2026.">
+<meta name="theme-color" content="#0a0b0e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0b0e'/%3E%3Cpath d='M9 24 16 7l7 17h-3.2l-1.4-3.8h-4.8L12.2 24H9zm5.7-6.6h2.6L16 13.2l-1.3 4.2z' fill='%23c6f24e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-inner">
+    <div class="brand">The AI Stack <b>Guide</b></div>
+    <div class="nav-links">
+      <a href="#method">Method</a>
+      <a href="#companies">Companies</a>
+      <a href="#boards">Rankings</a>
+      <a href="#value">Value</a>
+      <a href="#dedicated">Dedicated</a>
+      <a href="#aggregators">Aggregators</a>
+      <a href="#audio">Audio</a>
+      <a href="#stack">Calculator</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#quiz">Pick one</a>
+    </div>
+    <div class="nav-date" id="updated">25 November 2026</div>
+  </div>
+</nav>
+
+<header class="wrap hero">
+  <p class="eyebrow">Research report · November 2026</p>
+  <h1>Everything AI makes, and what it is <em>actually</em> worth.</h1>
+  <p class="lede">
+    Forty-one companies, four measured visual categories, and thirteen subscriptions — plus the text and
+    audio models that complete a real stack. The short version: <strong>quality and price are almost
+    unrelated</strong>, and the best subscription is rarely the most expensive one.
+  </p>
+
+  <div class="stats">
+    <div class="stat">
+      <div class="n">6.1×</div>
+      <div class="l">Price gap between the #1 image model and the #4 — 48 Elo apart</div>
+    </div>
+    <div class="stat">
+      <div class="n">$19.99</div>
+      <div class="l">Cheapest plan with a top-10 image model (Google AI Pro)</div>
+    </div>
+    <div class="stat">
+      <div class="n">41</div>
+      <div class="l">Companies mapped to the models they actually build</div>
+    </div>
+    <div class="stat">
+      <div class="n">1.1–4.4</div>
+      <div class="l">Trustpilot range across the tools in this guide</div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- 01 METHOD -->
+<section id="method">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">01</span><h2>How to read this</h2></div>
+    <p class="sec-sub">Three things will mislead you if nobody explains them first.</p>
+
+    <div class="notes">
+      <div class="note">
+        <h3>Elo is preference, not truth</h3>
+        <p>Every ranking here comes from Artificial Analysis arenas: two outputs, same prompt, blind vote. Elo says which one people <em>chose</em> — not which one is correct, on-brand, or usable in a client deck.</p>
+        <p>A 40-point gap is meaningful. A 5-point gap is noise.</p>
+      </div>
+      <div class="note">
+        <h3>Trustpilot measures billing</h3>
+        <p>Dedicated video tools score 1.1–1.6 while aggregators score 3.6–4.4. That is not a quality difference — it is a cancellation-friction difference.</p>
+        <p>Read those scores as <strong>how painful the subscription is</strong>, not how good the output is.</p>
+      </div>
+      <div class="note">
+        <h3>Credits are not currency</h3>
+        <p>Only Venice publishes a clean rate: 100 credits = $1. Everywhere else, a credit is a number the vendor picked. Compare <em>cost per finished clip or image</em>, never credits per dollar.</p>
+        <p>And nothing rolls over except Venice (2–3 months) and ElevenLabs (2 months).</p>
+      </div>
+    </div>
+
+    <h3 class="mini-head">The short answer</h3>
+    <div class="table-wrap">
+      <table class="mini">
+        <thead><tr><th>If you need…</th><th>Best model</th><th class="r">Elo</th><th>How to buy it</th><th>Budget path</th></tr></thead>
+        <tbody>
+          <tr><td class="name">Image quality</td><td data-label="Best model">GPT Image 2.6 Sunburst</td><td class="r num" data-label="Elo">1264</td><td data-label="How to buy">ChatGPT Plus</td><td data-label="Budget path">Google AI Pro · $19.99</td></tr>
+          <tr><td class="name">Image editing</td><td data-label="Best model">MAI-Image-2.7</td><td class="r num" data-label="Elo">1217</td><td data-label="How to buy">Azure AI Foundry (no consumer plan)</td><td data-label="Budget path">ChatGPT Plus · $20</td></tr>
+          <tr><td class="name">Text to video</td><td data-label="Best model">Wan 3.0</td><td class="r num" data-label="Elo">1175</td><td data-label="How to buy">Alibaba API, or via an aggregator</td><td data-label="Budget path">Pollo Pro · $29</td></tr>
+          <tr><td class="name">Image to video</td><td data-label="Best model">MAGI-2</td><td class="r num" data-label="Elo">1163</td><td data-label="How to buy">Sand.ai API, or via an aggregator</td><td data-label="Budget path">Pollo Pro · $29</td></tr>
+          <tr><td class="name">Text and code</td><td data-label="Best model">GPT-6 Astra / Claude Mythos</td><td class="r num" data-label="Elo">—</td><td data-label="How to buy">ChatGPT Plus or Claude Pro</td><td data-label="Budget path">Claude Pro · $17 annual</td></tr>
+          <tr><td class="name">Voice-over</td><td data-label="Best model">Eleven v4</td><td class="r num" data-label="Elo">—</td><td data-label="How to buy">ElevenLabs</td><td data-label="Budget path">ElevenLabs Starter · $5</td></tr>
+          <tr><td class="name">Music</td><td data-label="Best model">Suno v6</td><td class="r num" data-label="Elo">—</td><td data-label="How to buy">Suno</td><td data-label="Budget path">Suno free tier</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 02 COMPANIES -->
+<section id="companies">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">02</span><h2>Who actually makes what</h2></div>
+    <p class="sec-sub">
+      The name on the subscription is often not the name on the model. Midjourney builds its own.
+      Higgsfield licenses most of its catalogue. Microsoft quietly holds the #1 editing model.
+      <span id="companyCount" style="color:var(--accent)"></span>
+    </p>
+
+    <div class="filters" id="companyFilters"></div>
+    <div class="company-grid" id="companyGrid"></div>
+  </div>
+</section>
+
+<!-- 03 BOARDS -->
+<section id="boards">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">03</span><h2>The rankings that matter</h2></div>
+    <p class="sec-sub">
+      Top twelve per category, with the API price on the right. The axis is truncated to show the spread —
+      an Elo of 1000 is the anchor, not zero. The tables cover the models in this guide, so rank numbers
+      have gaps.
+    </p>
+
+    <div class="tabs" id="boardTabs"></div>
+
+    <div class="chart-card">
+      <div class="chart-head">
+        <h3 id="boardTitle">Text to Image</h3>
+        <span class="unit" id="boardUnit">$ / 1k images</span>
+      </div>
+      <p class="chart-sub"><span id="boardSource"></span> — <span id="boardBlurb"></span></p>
+      <div id="boardChart"></div>
+      <div class="legend">
+        <span>Bar colour = maker</span>
+        <span>Full-strength bars are the top three</span>
+        <span>Right column = creator API price</span>
+        <span class="mobile-only">Scroll the chart sideways</span>
+      </div>
+    </div>
+
+    <div class="table-wrap" style="margin-top:16px">
+      <details class="table-toggle">
+        <summary>Show the full dataset for this category</summary>
+        <div id="boardTable"></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 04 VALUE -->
+<section id="value">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">04</span><h2>Quality versus price</h2></div>
+    <p class="sec-sub">
+      If a point sits far left and high, it is a bargain. Far right and low is the worst place to be.
+      The #1 image model is also the priciest — six times the #4 for 48 Elo. In video, the priciest
+      model is not even the best one.
+    </p>
+
+    <div class="tabs" id="scatterTabs">
+      <button class="tab on" data-mode="t2i">Images</button>
+      <button class="tab" data-mode="t2v">Video</button>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-head">
+        <h3>Quality vs. API price</h3>
+        <span class="unit">log scale</span>
+      </div>
+      <p class="chart-sub">Hover any point for the model, maker, Elo and price.</p>
+      <div id="scatterChart"></div>
+      <div class="legend">
+        <span>Top-left = best value</span>
+        <span>Bottom-right = paying for brand</span>
+        <span>Dashed line = best quality at that price</span>
+        <span>Hover any point for details</span>
+        <span class="mobile-only">Scroll the chart sideways</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 DEDICATED -->
+<section id="dedicated">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">05</span><h2>Dedicated subscriptions</h2></div>
+    <p class="sec-sub">
+      One company, one bill, usually the deepest access to that company's own models. These are the plans
+      worth considering on their own — scored on measured quality, price per usable output, and how painful
+      the billing is. Annual figures are the effective monthly price when you pay for a full year.
+    </p>
+    <div class="sub-grid" id="dedicatedGrid"></div>
+  </div>
+</section>
+
+<!-- 06 AGGREGATORS -->
+<section id="aggregators">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">06</span><h2>Aggregators</h2></div>
+    <p class="sec-sub">
+      Many models, one bill. Half the price, most of the capability, and a set of trade-offs nobody
+      puts on the pricing page. Runway and Magnific appear in both sections because they are hybrids:
+      first-party tools that also resell other labs' models.
+    </p>
+
+    <h3 class="mini-head" style="margin-top:0">The trade, in one table</h3>
+    <div class="table-wrap">
+      <table class="mini">
+        <thead><tr><th>Decision</th><th>Dedicated</th><th>Aggregator</th><th>Edge</th></tr></thead>
+        <tbody>
+          <tr><td class="name">Cost of a full visual stack</td><td data-label="Dedicated">$100–140 / mo</td><td data-label="Aggregator">$29–68 / mo</td><td data-label="Edge">Aggregator</td></tr>
+          <tr><td class="name">Model access</td><td data-label="Dedicated">One family, every control</td><td data-label="Aggregator">5–12 families, default settings</td><td data-label="Edge">Dedicated</td></tr>
+          <tr><td class="name">Newest model</td><td data-label="Dedicated">Launch day</td><td data-label="Aggregator">Weeks later</td><td data-label="Edge">Dedicated</td></tr>
+          <tr><td class="name">Billing surface</td><td data-label="Dedicated">One vendor per tool</td><td data-label="Aggregator">One bill for everything</td><td data-label="Edge">Aggregator</td></tr>
+          <tr><td class="name">Credit clarity</td><td data-label="Dedicated">Per-product plans</td><td data-label="Aggregator">Opaque, model-dependent</td><td data-label="Edge">Dedicated</td></tr>
+          <tr><td class="name">Billing friction (video tools)</td><td data-label="Dedicated">1.1–1.6 on Trustpilot</td><td data-label="Aggregator">3.6–4.4 on Trustpilot</td><td data-label="Edge">Aggregator</td></tr>
+          <tr><td class="name">Best for</td><td data-label="Dedicated">Client production on one model</td><td data-label="Aggregator">Testing, breadth, tight budgets</td><td data-label="Edge">Depends</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sec-sub" style="margin-top:14px;margin-bottom:26px">
+      The honest answer for most people is one dedicated tool for the work that pays and one aggregator
+      for everything else — about $60–100 a month, below the full dedicated stack and above the cheapest
+      single subscription.
+    </p>
+    <div class="sub-grid" id="aggregatorGrid"></div>
+  </div>
+</section>
+
+<!-- 07 AUDIO -->
+<section id="audio">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">07</span><h2>Audio, the forgotten line item</h2></div>
+    <p class="sec-sub">
+      Almost every video workflow needs a voice or a track. This is the category aggregators cover worst,
+      so it usually stays a separate subscription.
+    </p>
+    <div class="sub-grid" id="audioGrid"></div>
+  </div>
+</section>
+
+<!-- 08 CALCULATOR -->
+<section id="stack">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">08</span><h2>What your stack actually costs</h2></div>
+    <p class="sec-sub">
+      Tick what you pay for. The comparison is against a single aggregator at annual pricing —
+      cheaper, but not equivalent.
+    </p>
+
+    <div class="calc">
+      <div class="calc-list" id="calcList"></div>
+      <div class="calc-panel">
+        <div class="calc-total" id="calcTotal">$0<small>/mo</small></div>
+        <div class="calc-year" id="calcYear"></div>
+        <div class="bar-compare" id="calcBars"></div>
+        <div class="savings" id="calcSavings"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 REVIEWS -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">09</span><h2>What the reviews really say</h2></div>
+    <p class="sec-sub">
+      Sorted by Trustpilot score, with sample size shown. Notice that the tools with the best models
+      have the worst scores — and the cheapest aggregators have the best.
+    </p>
+    <div class="rev-grid" id="reviewGrid"></div>
+    <p class="sec-sub" style="margin-top:22px;margin-bottom:0">
+      A 4.4 from 5,000 reviews is a real signal. A 4.4 from 90 is an anecdote. Both appear in this market,
+      and vendors quote them identically. Trustpilot data was collected only for tools whose review page
+      maps to the subscription itself. The big bundles are excluded because their reviews are about the
+      company, not the plan; the audio tools have no comparable sample.
+    </p>
+  </div>
+</section>
+
+<!-- 10 QUIZ -->
+<section id="quiz">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">10</span><h2>If you only buy one</h2></div>
+    <p class="sec-sub">Four questions. One recommendation, based on the data above rather than affiliate links.</p>
+
+    <div class="quiz">
+      <div id="quizForm"></div>
+      <div class="quiz-actions">
+        <button class="btn" id="quizRun">Get my pick</button>
+        <button class="btn ghost" id="quizReset">Reset</button>
+      </div>
+      <div id="quizResult"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 CAVEATS -->
+<section id="caveats">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">11</span><h2>What this guide gets wrong</h2></div>
+    <p class="sec-sub">Every price list has an expiry date and a marketing department behind it.</p>
+
+    <div class="caveats">
+      <div>
+        <h3>Caveats</h3>
+        <ul>
+          <li><b>It is Black Friday.</b> Higgsfield, Kling, Pollo and Suno are all running 35–70% promos that end within days. List prices are the honest comparison; promo prices are the ones you can actually buy today.</li>
+          <li><b>Annual pricing is a lock.</b> Most of the good numbers assume twelve months upfront. The monthly price is often double.</li>
+          <li><b>API price is not subscription price.</b> A model at $210 per 1,000 images can still be cheap inside a $20 plan with caps.</li>
+          <li><b>Elo measures preference.</b> Brand style, prompt adherence and text rendering are not fully captured by pairwise votes.</li>
+          <li><b>Some models have no public rank.</b> Midjourney and Runway Gen-4.5 are absent from the arenas. That is a gap in the evidence, not proof they are worse.</li>
+          <li><b>Review samples are uneven.</b> Venice has 79 reviews; Higgsfield has 5,666. Treat them differently.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Sources</h3>
+        <p class="sources">
+          Artificial Analysis — AA-Image-T2I v2.1, AA-Image-Editing v2.1, AA-Video-T2V v2.1,
+          AA-Video-I2V v2.1 (Elo, samples, API pricing).<br><br>
+          Vendor pricing pages — midjourney.com help centre, runwayml.com, kling.ai, magnific.ai,
+          krea.ai, venice.ai, higgsfield.ai, pollo.ai, elevenlabs.io, suno.com, claude.com,
+          openai.com/chatgpt, Google AI plans.<br><br>
+          Trustpilot review pages for each vendor, with sample sizes as shown.<br><br>
+          All figures accessed 25 November 2026. Prices in USD unless marked €, excluding tax.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <span>The AI Stack Guide · compiled 25 November 2026</span>
+  <span>No affiliate links. No sponsored placements.</span>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

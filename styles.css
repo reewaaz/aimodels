@@ -529,8 +529,16 @@ footer { border-top: 1px solid var(--line); padding: 30px 0 50px; font-size: 12p
   section { padding: 46px 0; }
   .sub-grid { grid-template-columns: 1fr; }
   .pros-cons { grid-template-columns: 1fr; }
-  .nav-inner { gap: 16px; }
+  .nav-inner { gap: 16px; height: 52px; }
   .brand { display: none; }
+  .nav-links {
+    gap: 18px;
+    font-size: 12.5px;
+    padding-right: 20px;
+    -webkit-mask-image: linear-gradient(to right, #000 86%, transparent 100%);
+    mask-image: linear-gradient(to right, #000 86%, transparent 100%);
+  }
+  .nav-links a { padding: 10px 0; }
   table { min-width: 560px; }
   table.mini { min-width: 0; }
   table.mini thead { display: none; }

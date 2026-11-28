@@ -3,6 +3,8 @@
 A self-contained research report on who makes which AI model, how the models rank, and whether each
 subscription is worth the money.
 
+**Live:** https://reewaaz.github.io/aimodels/
+
 Open `index.html` in any browser. No build step, no server, no network access required.
 
 ## Files
